@@ -1,6 +1,6 @@
 # Release desk
 
-**Current channel: private review.** No tag, public installer, live update feed or auto-updater is being shipped here. The workspace has a folder ZIP labeled 1.1, but AssemblyVersion is 1.0.0.0; neither is being advertised as the official release version. Until an authoritative version is chosen, update manually from approved builds.
+**Current status:** The reviewed Windows package is v1.0.1. The v1.0.2 source adds a GitHub Releases updater but was newer than that package. No release is published and the update flow is not verified end to end. The client queries this repository without a token, so it cannot see private releases. Its optional GitHub asset digest check is not publisher-signature verification.
 
 ## First real release
 
@@ -13,4 +13,4 @@
 
 Use versioned release assets, not mutable URLs alone. Use HTTPS and verify a signed manifest anchored to a publisher public key in the application; then verify artifact hash and publisher signature before installing. Treat version, channel, architecture, size, URL and SHA-256 as signed manifest fields. Compare versions semantically, separate stable and prerelease, reject downgrades outside a deliberate recovery process, and test network failure, tampered asset and rollback. Stage and verify the new executable before replacing the old one. Preserve user data outside the install path. Do not fetch or enable an update until all gates above are met.
 
-The reviewed code was not changed to implement this design.
+The checklist above describes what remains before the updater is ready to ship.

@@ -2,11 +2,11 @@
 
 <img src="cover.png" width="290" alt="Low-poly desk cat with a pencil on her yellow sticky note">
 
-<h1>Sticky Buddy</h1>
+<h1>Poyo Cat</h1>
 
 **A desktop cat with a life of her own.**
 
-`WINDOWS 10 / 11` · `PORTABLE` · `PRIVATE REVIEW`
+`WINDOWS 10 / 11` · `PORTABLE` · `DOCS & SHOWCASE`
 
 [Quick start](#quick-start) · [Field guide](guide.md) · [Release desk](releases.md) · [Showcase source](index.html)
 
@@ -33,7 +33,12 @@ She starts on a sticky note. Then she hears your music, leaves a doodle, or clim
 The current build is unsigned. Only run a copy you trust. This review does not distribute the executable. See the [field guide](guide.md) for controls, data and manual updating.
 
 > [!NOTE]
-> Review snapshot, December 10, 2026. Branding is provisional. The source app currently calls the frog visitor Pip; it calls the executable StickyBuddy. The updater is not implemented or enabled.
+> Poyo Cat is the cat; Pip is still her frog visitor. The executable is still `StickyBuddy.exe`.
+
+### What’s new
+
+- **v1.0.1 package:** Optional Poyo reply chime and Venice screenshot transcription for small text.
+- **v1.0.2 source:** GitHub Releases update checking and an automatic-update toggle. No live release here yet.
 
 ### Project desk
 

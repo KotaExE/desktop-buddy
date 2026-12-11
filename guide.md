@@ -17,6 +17,8 @@ Unzip a trusted build and open `StickyBuddy.exe`. Requires Windows 10 version 18
 
 Open **Her brain → Set up her brain…** to choose Anthropic, Venice or OpenAI and enter your own key. The notepad opens chat; use the pencil to select a snip. Hold **Shift** for a rectangular capture. A snip is copied to your clipboard; review what you're sharing before you send it. App context, prompts and shared snips can go to your configured provider; web access and optional fallback may involve additional requests and billing. Review those toggles rather than assuming chat is local. Windows user-bound protection is used for stored provider keys.
 
+The v1.0.1 package adds a soft reply chime. Turn it off under **Her brain → Play a little sound when she replies**. With Venice configured, a shared screenshot can also be transcribed; review it for personal information or keys before sending.
+
 ## Update or remove
 
 Quit from the tray and replace the executable with a trusted build, then reopen it. Save a known-good executable and back up `%APPDATA%\StickyBuddy` before testing a newer build. Settings, chat, memory and notes live there; replacing the exe is not the same as erasing that data. To remove the app, turn off **Start with Windows** if enabled, quit, and delete the executable. Only remove the app data folder if you intend to erase the local data.

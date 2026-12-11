@@ -1,6 +1,6 @@
 # Release desk
 
-**Current status:** The reviewed Windows package is v1.0.1. The v1.0.2 source adds a GitHub Releases updater but was newer than that package. No release is published and the update flow is not verified end to end. The client queries this repository without a token, so it cannot see private releases. Its optional GitHub asset digest check is not publisher-signature verification.
+**Current status:** [v1.0.2](https://github.com/KotaExE/desktop-buddy/releases/tag/v1.0.2) is the latest published Windows package. It includes the GitHub Releases updater, but automatic replacement has not been verified end to end. The client queries this repository without a token, so it cannot see private releases. Its optional GitHub asset digest check is not publisher-signature verification.
 
 ## First real release
 

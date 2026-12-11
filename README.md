@@ -30,7 +30,7 @@ She starts on a sticky note. Then she hears your music, leaves a doodle, or clim
 2. Right-click the character or tray icon to change the look, audio response, roaming, or OLED options.
 3. Optional: open **Her brain → Set up her brain…** to connect your own provider. The desktop companion works without a key.
 
-The current build is unsigned. Only run a copy you trust. This review does not distribute the executable. See the [field guide](guide.md) for controls, data and manual updating.
+The current build is unsigned. Only run a copy you trust. Download the portable ZIP from [GitHub Releases](https://github.com/KotaExE/desktop-buddy/releases/latest). See the [field guide](guide.md) for controls, data and manual updating.
 
 > [!NOTE]
 > Poyo Cat is the cat; Pip is still her frog visitor. The executable is still `StickyBuddy.exe`.
@@ -38,7 +38,7 @@ The current build is unsigned. Only run a copy you trust. This review does not d
 ### What’s new
 
 - **v1.0.1 package:** Optional Poyo reply chime and Venice screenshot transcription for small text.
-- **v1.0.2 source:** GitHub Releases update checking and an automatic-update toggle. No live release here yet.
+- **v1.0.2 source:** GitHub Releases update checking and an automatic-update toggle. [Download v1.0.2](https://github.com/KotaExE/desktop-buddy/releases/tag/v1.0.2). Automatic replacement has not yet been verified end to end.
 
 ### Project desk
 
